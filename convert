@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# this is the wrapper script for convert.py, which converts a folder of Apple Lossless mp4s to flacs.
+# replace [path to convert.py] with the path to convert.py, then do chmod +x on this script and copy it to /usr/bin.
+# to use it, navigate to the directory of mp4s you'd like to convert, and type "convert"
+
+python3 [path to convert.py]/convert.py
