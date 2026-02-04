@@ -1,3 +1,5 @@
+# This script converts a directory of Apple Lossless .mp4 files to .flacs
+
 import subprocess
 import os
 
