@@ -1,3 +1,10 @@
 #!/bin/bash
 
-python3 [path to tag_flacs.py]/tag_flacs.py
+# Tags flac files in the current directory with album cover art
+
+if [ -n "$1" ]; then
+    metaflac --import-picture-from="$1" *.flac
+else
+    echo "Please enter the filename of the album cover."
+fi
+
